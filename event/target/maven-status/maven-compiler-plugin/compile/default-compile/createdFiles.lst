@@ -1,0 +1,11 @@
+com\esprit\microsevices\event\Service\EventService.class
+com\esprit\microsevices\event\utility\GeneralUtil.class
+com\esprit\microsevices\event\entities\EventCategory.class
+com\esprit\microsevices\event\Service\EventCategoryService.class
+com\esprit\microsevices\event\repository\EventCategoryRepo.class
+com\esprit\microsevices\event\Controller\CategoryController.class
+com\esprit\microsevices\event\EventApplication.class
+com\esprit\microsevices\event\repository\EventRepo.class
+com\esprit\microsevices\event\Controller\EventController.class
+com\esprit\microsevices\event\entities\Event.class
+com\esprit\microsevices\event\Service\EmailService.class
